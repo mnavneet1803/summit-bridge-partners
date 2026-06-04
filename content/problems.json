@@ -1,0 +1,38 @@
+[
+  {
+    "id": "leads",
+    "title": "Not Getting Enough Leads",
+    "description": "Your website looks fine but the phone isn't ringing and your inbox stays quiet.",
+    "icon": "UserMinus"
+  },
+  {
+    "id": "outdated",
+    "title": "Outdated Website",
+    "description": "Your site doesn't reflect the quality of your business — and customers notice.",
+    "icon": "MonitorX"
+  },
+  {
+    "id": "manual",
+    "title": "Too Many Manual Tasks",
+    "description": "You're spending hours on follow-ups, scheduling, and data entry that should be automatic.",
+    "icon": "Repeat"
+  },
+  {
+    "id": "competitors",
+    "title": "Losing to Competitors",
+    "description": "Other businesses in your area show up first on Google and look more professional online.",
+    "icon": "ArrowDownRight"
+  },
+  {
+    "id": "visibility",
+    "title": "Poor Online Visibility",
+    "description": "When someone searches for your services locally, your business is hard to find.",
+    "icon": "SearchX"
+  },
+  {
+    "id": "followup",
+    "title": "Customer Follow-Up Issues",
+    "description": "Leads slip through the cracks because there's no system to nurture them.",
+    "icon": "MessageSquareOff"
+  }
+]

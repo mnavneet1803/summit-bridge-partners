@@ -1,0 +1,80 @@
+[
+  {
+    "id": "websites",
+    "slug": "websites",
+    "title": "A Website That Brings In Customers",
+    "outcome": "More calls, quotes, and bookings",
+    "description": "A clean, professional site that works on phones, shows what you do best, and makes it easy for people to reach you.",
+    "benefits": [
+      "Looks great on phones — where most customers find you",
+      "Big, obvious buttons to call, book, or request a quote",
+      "Loads fast so people don't click away"
+    ],
+    "icon": "Layout"
+  },
+  {
+    "id": "local-seo",
+    "slug": "local-seo",
+    "title": "Get Found on Google in Edmonton",
+    "outcome": "Show up when Edmonton customers search",
+    "description": "When someone in Edmonton or the surrounding area searches for your service, your business shows up — on Google Maps and in search results.",
+    "benefits": [
+      "Google Business Profile tuned for Edmonton-area searches",
+      "Pages written for how Albertans search — not generic national keywords",
+      "Help getting more reviews from happy local customers"
+    ],
+    "icon": "MapPinned"
+  },
+  {
+    "id": "automation",
+    "slug": "automation",
+    "title": "Stop Doing the Same Tasks Over and Over",
+    "outcome": "Get hours back every week",
+    "description": "Automatic follow-up emails, appointment reminders, and booking confirmations — so you're not stuck chasing people manually.",
+    "benefits": [
+      "Follow up with new leads automatically",
+      "Send appointment reminders by email or text",
+      "Capture inquiries even when you're on a job or with a client"
+    ],
+    "icon": "Workflow"
+  },
+  {
+    "id": "ecommerce",
+    "slug": "ecommerce",
+    "title": "Take Orders & Bookings Online",
+    "outcome": "Make money while you're closed",
+    "description": "Let customers order, pay, or book appointments online — evenings, weekends, whenever works for them.",
+    "benefits": [
+      "Safe, simple online payments",
+      "Menus, products, or services easy to browse",
+      "Confirmations sent automatically to you and your customer"
+    ],
+    "icon": "ShoppingBag"
+  },
+  {
+    "id": "crm",
+    "slug": "crm",
+    "title": "Keep Track of Every Customer",
+    "outcome": "Never forget a follow-up again",
+    "description": "One simple place for every inquiry, quote, and conversation — so nothing slips through the cracks.",
+    "benefits": [
+      "All your contacts and leads in one spot",
+      "See who you've quoted and who needs a follow-up",
+      "Reminders so busy days don't mean lost business"
+    ],
+    "icon": "Users"
+  },
+  {
+    "id": "support",
+    "slug": "support",
+    "title": "Ongoing Help When You Need It",
+    "outcome": "Peace of mind after go-live",
+    "description": "Updates, fixes, and changes handled for you — plus an Edmonton contact you can actually reach.",
+    "benefits": [
+      "Regular check-ins on how your site is performing",
+      "We handle updates so you don't have to worry",
+      "Priority help when you need something changed"
+    ],
+    "icon": "ShieldCheck"
+  }
+]

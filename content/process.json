@@ -1,0 +1,22 @@
+[
+  {
+    "number": 1,
+    "title": "Free Discovery Call",
+    "description": "A relaxed 30-minute chat about your business — what's working, what's not, and what you'd like to improve. No pressure."
+  },
+  {
+    "number": 2,
+    "title": "Your Plan & Quote",
+    "description": "We lay out exactly what we'll do, how long it takes, and what it costs — in writing, before anything starts."
+  },
+  {
+    "number": 3,
+    "title": "We Build It Together",
+    "description": "We handle the work and keep you in the loop with previews. You approve before anything goes live."
+  },
+  {
+    "number": 4,
+    "title": "Launch & Stay Supported",
+    "description": "We go live, show you how everything works, and stick around for updates and help down the road."
+  }
+]

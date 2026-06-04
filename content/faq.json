@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pricing",
+    "question": "How much does this cost?",
+    "answer": "It depends on what you need — a simple brochure site is different from online booking plus follow-up emails. After your free call, we'll send a written quote with everything included. Most Edmonton small business projects are in a range we'll discuss openly on the call. No hidden fees.",
+    "category": "general"
+  },
+  {
+    "id": "timeline",
+    "question": "How long until my new site is live?",
+    "answer": "Most websites are ready in 4–8 weeks. If you need online booking, a shop, or multiple automations, it may take a bit longer. We'll give you a realistic date on your free call and keep you posted along the way.",
+    "category": "general"
+  },
+  {
+    "id": "support",
+    "question": "What if I need help after launch?",
+    "answer": "We're not going anywhere. Many Edmonton and Alberta clients stay with us for updates, seasonal changes, and ongoing support. You can call or email your local contact — same as during the project.",
+    "category": "support"
+  },
+  {
+    "id": "redesign",
+    "question": "I already have a website. Can you fix it?",
+    "answer": "Yes — that's most of our work. If your site looks dated, doesn't show up when Edmonton customers search on Google, or isn't bringing in calls, we can refresh it, improve your Google listing, or add booking and follow-ups. We'll tell you honestly what we'd change on your free call.",
+    "category": "services"
+  },
+  {
+    "id": "maintenance",
+    "question": "What's included in ongoing support?",
+    "answer": "Think of it like having someone on call for your online presence — text changes, photo swaps, keeping things running smoothly, and help when something needs fixing. We'll recommend a plan that fits how often you need updates.",
+    "category": "support"
+  },
+  {
+    "id": "consultation",
+    "question": "What happens on the free consultation?",
+    "answer": "It's a 30-minute phone or video call. You tell us about your business and what's frustrating you online. We share honest ideas — even if we're not the right fit. No hard sell, no jargon.",
+    "category": "general"
+  },
+  {
+    "id": "location",
+    "question": "Do you only work in Edmonton?",
+    "answer": "Edmonton and the greater area — including St. Albert, Sherwood Park, Leduc, and Spruce Grove — is our home market. We also work with businesses across Alberta and take select projects elsewhere in Canada. Calls and updates happen on your schedule, Mountain Time.",
+    "category": "general"
+  },
+  {
+    "id": "technical",
+    "question": "I'm not good with computers. Is that a problem?",
+    "answer": "Not at all — most of our clients say the same thing. We explain everything in everyday language and handle the technical side. You focus on running your business.",
+    "category": "general"
+  }
+]

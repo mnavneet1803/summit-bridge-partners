@@ -1,0 +1,32 @@
+[
+  {
+    "title": "A Real Person in Edmonton",
+    "description": "You'll talk to someone local who gets Alberta small business — not a ticket system or call centre halfway across the world.",
+    "icon": "MapPin"
+  },
+  {
+    "title": "We Start With Your Business",
+    "description": "Before we suggest anything, we learn how you operate, who your customers are in Edmonton and area, and what success looks like for you.",
+    "icon": "Briefcase"
+  },
+  {
+    "title": "Done in Weeks, Not Months",
+    "description": "Most websites go live in 4–8 weeks. We give you a real timeline and stick to it.",
+    "icon": "Zap"
+  },
+  {
+    "title": "A Partner, Not a One-Off Vendor",
+    "description": "Seasonal updates, new services, busy periods — we're here when your business changes.",
+    "icon": "HeartHandshake"
+  },
+  {
+    "title": "No Surprises on Price",
+    "description": "Clear quote after your free call. No hidden fees, no nickel-and-diming you for small changes.",
+    "icon": "Eye"
+  },
+  {
+    "title": "Results You Can Point To",
+    "description": "More calls, fuller books, less admin — that's how we measure success, not buzzwords.",
+    "icon": "Target"
+  }
+]

@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "contractors",
+    "name": "Contractors",
+    "headline": "More quote requests, less time on the phone",
+    "icon": "Hammer",
+    "problems": [
+      "Website doesn't showcase your best work",
+      "Competitors rank higher on Google for local searches",
+      "Quote requests get lost in email and voicemail",
+      "No system to follow up with leads automatically"
+    ],
+    "solutions": [
+      {
+        "title": "Portfolio Websites That Win Jobs",
+        "description": "Showcase your projects with before-and-after galleries, service area pages, and easy quote request forms."
+      },
+      {
+        "title": "Local Search Dominance",
+        "description": "Get found when homeowners search for contractors in your city — on Google Maps and organic search."
+      },
+      {
+        "title": "Automated Lead Follow-Up",
+        "description": "Every quote request triggers an instant confirmation and follow-up sequence so no lead goes cold."
+      }
+    ],
+    "results": [
+      "3–4× more quote requests from your website",
+      "First-page Google visibility in your service area",
+      "8+ hours saved monthly on manual follow-ups"
+    ],
+    "testimonial": {
+      "quote": "We went from two quote requests a month to eight or ten. The website actually works for us now.",
+      "name": "Mike Richardson",
+      "role": "Owner, Richardson Home Renovations"
+    }
+  },
+  {
+    "slug": "real-estate",
+    "name": "Real Estate",
+    "headline": "Stand out in a crowded market",
+    "icon": "Home",
+    "problems": [
+      "Generic agent website that looks like everyone else's",
+      "Listings don't get enough online visibility",
+      "Lead capture forms that nobody fills out",
+      "No automated nurture for buyer and seller leads"
+    ],
+    "solutions": [
+      {
+        "title": "Agent Websites That Build Your Brand",
+        "description": "Personal branding, featured listings, neighbourhood guides, and compelling lead magnets."
+      },
+      {
+        "title": "Lead Capture & Nurture",
+        "description": "Smart forms and automated email sequences that keep you top-of-mind with prospects."
+      },
+      {
+        "title": "Local Market SEO",
+        "description": "Rank for neighbourhood and property-type searches in your farm area."
+      }
+    ],
+    "results": [
+      "2× more qualified buyer and seller leads",
+      "Stronger personal brand in your market",
+      "Automated follow-up for every inquiry"
+    ]
+  },
+  {
+    "slug": "restaurants",
+    "name": "Restaurants",
+    "headline": "Fill more tables and grow takeout orders",
+    "icon": "UtensilsCrossed",
+    "problems": [
+      "Menu buried in a PDF that nobody reads on mobile",
+      "Low visibility on Google Maps",
+      "No online reservation or ordering system",
+      "Social media doesn't drive enough foot traffic"
+    ],
+    "solutions": [
+      {
+        "title": "Appetizing Online Presence",
+        "description": "Beautiful menu pages, photo galleries, and mobile-first design that makes people hungry."
+      },
+      {
+        "title": "Reservations & Online Ordering",
+        "description": "Let customers book a table or place an order directly from your website."
+      },
+      {
+        "title": "Google Maps Optimization",
+        "description": "Show up in the top results when hungry customers search nearby."
+      }
+    ],
+    "results": [
+      "30–40% more reservations from online searches",
+      "Top 3 Google Maps ranking in your area",
+      "Increased takeout and delivery orders"
+    ]
+  },
+  {
+    "slug": "dentists",
+    "name": "Dentists",
+    "headline": "More new patients, fewer empty chairs",
+    "icon": "Smile",
+    "problems": [
+      "Website looks outdated compared to newer practices",
+      "Patients can't book appointments online",
+      "High no-show rates without automated reminders",
+      "Not enough new patient inquiries from search"
+    ],
+    "solutions": [
+      {
+        "title": "Patient-Focused Websites",
+        "description": "Service pages, team bios, insurance info, and online booking that makes scheduling effortless."
+      },
+      {
+        "title": "Online Appointment Booking",
+        "description": "Let new and existing patients book 24/7 — reducing phone volume for your front desk."
+      },
+      {
+        "title": "Automated Reminders",
+        "description": "Email and SMS reminders that reduce no-shows and keep your schedule full."
+      }
+    ],
+    "results": [
+      "2× increase in online patient bookings",
+      "35% reduction in no-show rates",
+      "60% more new patient inquiries"
+    ],
+    "testimonial": {
+      "quote": "Our new patient bookings doubled. The online booking system alone was a game-changer.",
+      "name": "Dr. Sarah Chen",
+      "role": "Owner, Bright Smile Dental"
+    }
+  },
+  {
+    "slug": "clinics",
+    "name": "Clinics",
+    "headline": "Streamline patient intake and grow your practice",
+    "icon": "Stethoscope",
+    "problems": [
+      "Phone lines overwhelmed with scheduling calls",
+      "Patient forms handled on paper or inconsistently",
+      "Referrals not tracked or followed up",
+      "Website doesn't communicate your specialties clearly"
+    ],
+    "solutions": [
+      {
+        "title": "Multi-Provider Clinic Websites",
+        "description": "Provider profiles, service lines, insurance acceptance, and clear paths to book."
+      },
+      {
+        "title": "Digital Intake & Scheduling",
+        "description": "Online forms and booking that reduce front-desk workload and improve patient experience."
+      },
+      {
+        "title": "Referral & Follow-Up Systems",
+        "description": "Track referrals and automate follow-up communications with patients."
+      }
+    ],
+    "results": [
+      "50% reduction in scheduling phone calls",
+      "Faster patient intake with digital forms",
+      "Improved patient satisfaction scores"
+    ]
+  },
+  {
+    "slug": "insurance-brokers",
+    "name": "Insurance Brokers",
+    "headline": "Capture more leads and retain more clients",
+    "icon": "Shield",
+    "problems": [
+      "Leads from the website go into a black hole",
+      "Manual follow-ups take hours every week",
+      "Website doesn't explain your specialties clearly",
+      "Clients forget to renew because there's no reminder system"
+    ],
+    "solutions": [
+      {
+        "title": "Trust-Building Broker Websites",
+        "description": "Professional design, clear service pages, and quote request forms that convert visitors."
+      },
+      {
+        "title": "Lead Automation",
+        "description": "Instant follow-up sequences for every inquiry so you respond before competitors."
+      },
+      {
+        "title": "Client Retention Tools",
+        "description": "Renewal reminders and check-in emails that keep clients engaged year-round."
+      }
+    ],
+    "results": [
+      "25+ hours saved monthly on follow-ups",
+      "30% improvement in lead conversion",
+      "15% increase in client retention"
+    ],
+    "testimonial": {
+      "quote": "The automation alone saves me about six hours a week on follow-ups. Worth every penny.",
+      "name": "James Okonkwo",
+      "role": "Broker, Okonkwo Insurance Group"
+    }
+  },
+  {
+    "slug": "accountants",
+    "name": "Accountants",
+    "headline": "Attract better clients and simplify intake",
+    "icon": "Calculator",
+    "problems": [
+      "Website doesn't convey expertise or specialization",
+      "Tax season overwhelms with manual client communication",
+      "No system for year-round client engagement",
+      "Competitors appear more credible online"
+    ],
+    "solutions": [
+      {
+        "title": "Authority-Building Websites",
+        "description": "Service pages, team credentials, client resources, and secure document upload portals."
+      },
+      {
+        "title": "Client Communication Automation",
+        "description": "Automated reminders for deadlines, document requests, and appointment scheduling."
+      },
+      {
+        "title": "Lead Qualification Forms",
+        "description": "Smart intake forms that pre-qualify prospects so you focus on the right clients."
+      }
+    ],
+    "results": [
+      "More qualified consultation requests",
+      "Reduced admin time during tax season",
+      "Year-round client engagement and retention"
+    ]
+  },
+  {
+    "slug": "professional-services",
+    "name": "Professional Services",
+    "headline": "Look as professional online as you are in person",
+    "icon": "Briefcase",
+    "problems": [
+      "Website doesn't reflect the quality of your work",
+      "Potential clients can't easily understand what you offer",
+      "No clear path from website visit to consultation booking",
+      "Competitors with better sites win the first impression"
+    ],
+    "solutions": [
+      {
+        "title": "Consultation-Driven Websites",
+        "description": "Clear service descriptions, case highlights, and prominent booking CTAs."
+      },
+      {
+        "title": "Thought Leadership Content",
+        "description": "Blog and resource sections that build trust and improve search visibility."
+      },
+      {
+        "title": "Client Onboarding Automation",
+        "description": "Streamlined intake forms and welcome sequences for new clients."
+      }
+    ],
+    "results": [
+      "Higher-quality consultation bookings",
+      "Improved credibility with prospective clients",
+      "More inbound leads from search and referrals"
+    ]
+  }
+]

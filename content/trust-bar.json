@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Edmonton Team You Can Reach",
+    "description": "Local contact in Mountain Time — plain English, no runaround, no overseas handoffs.",
+    "icon": "MapPin"
+  },
+  {
+    "label": "Clear Pricing Up Front",
+    "description": "After a free call, you get an honest quote. No surprise invoices later.",
+    "icon": "Eye"
+  },
+  {
+    "label": "Fast Replies",
+    "description": "We respond within one business day — usually the same afternoon.",
+    "icon": "Clock"
+  },
+  {
+    "label": "We Stay After Launch",
+    "description": "Need a change next month or next year? We're still here in Edmonton.",
+    "icon": "HeartHandshake"
+  },
+  {
+    "label": "Built Around Your Goals",
+    "description": "More calls, more bookings, less paperwork — not fancy tech for its own sake.",
+    "icon": "TrendingUp"
+  }
+]

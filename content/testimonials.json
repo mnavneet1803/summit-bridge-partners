@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "quote": "They're actually in Edmonton — I liked that I wasn't explaining Alberta to someone in another province. We went from two quote requests a month to eight or ten. People find us on Google now.",
+    "name": "Mike Richardson",
+    "role": "Owner",
+    "business": "Richardson Home Renovations",
+    "location": "Edmonton, AB"
+  },
+  {
+    "id": "2",
+    "quote": "I'm not techy at all. Alex walked me through everything like a normal conversation. Our new patient bookings doubled in the first three months — huge for our clinic in Edmonton.",
+    "name": "Dr. Sarah Chen",
+    "role": "Owner",
+    "business": "Bright Smile Dental",
+    "location": "Edmonton, AB"
+  },
+  {
+    "id": "3",
+    "quote": "The follow-up emails alone save me six hours a week. I used to track everything in spreadsheets. Now leads get answered right away. Worth every dollar for an Alberta business owner.",
+    "name": "James Okonkwo",
+    "role": "Owner",
+    "business": "Okonkwo Insurance Group",
+    "location": "Sherwood Park, AB"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "richardson-renovations",
+    "client": "Richardson Home Renovations",
+    "industry": "Contractors",
+    "headline": "From invisible online to 4× more quote requests",
+    "metric": "4× quote requests",
+    "challenge": "Richardson Home Renovations had an outdated website that didn't show up when Edmonton homeowners searched on Google. Most work came from referrals, but they were losing jobs to competitors with stronger local visibility.",
+    "solution": "We built a mobile-first website showcasing their portfolio, optimized for Edmonton and area searches on Google, and added a simple quote request form with automated follow-up emails.",
+    "results": [
+      { "label": "Quote requests", "value": "4× increase" },
+      { "label": "Google visibility", "value": "Page 1 for 12 keywords" },
+      { "label": "Time saved", "value": "8 hrs/month on follow-ups" }
+    ],
+    "quote": "We went from getting maybe two quote requests a month to eight or ten. Best investment we've made in the business.",
+    "featured": true
+  },
+  {
+    "slug": "bright-smile-dental",
+    "client": "Bright Smile Dental",
+    "industry": "Dentists",
+    "headline": "Doubled online patient bookings in 90 days",
+    "metric": "2× bookings",
+    "challenge": "Bright Smile Dental relied on phone calls for appointments. Their website was hard to navigate on mobile, and new patients couldn't book online.",
+    "solution": "We redesigned their site with clear service pages, integrated online booking, and automated appointment reminders to reduce no-shows.",
+    "results": [
+      { "label": "Online bookings", "value": "2× increase" },
+      { "label": "No-show rate", "value": "35% reduction" },
+      { "label": "New patient inquiries", "value": "60% increase" }
+    ],
+    "quote": "Our new patient bookings doubled. The online booking system alone was a game-changer for our front desk.",
+    "featured": true
+  },
+  {
+    "slug": "harbourfront-bistro",
+    "client": "Harbourfront Bistro",
+    "industry": "Restaurants",
+    "headline": "40% more reservations from Google searches",
+    "metric": "40% more reservations",
+    "challenge": "Harbourfront Bistro had great food but poor visibility when Edmonton diners searched on Google Maps. Competitors ranked higher, and their menu was only available as a PDF.",
+    "solution": "We optimized their Google Business Profile, built a modern site with an interactive menu and reservation system, and set up automated confirmation emails.",
+    "results": [
+      { "label": "Reservations", "value": "40% increase" },
+      { "label": "Google Maps ranking", "value": "Top 3 locally" },
+      { "label": "Website traffic", "value": "3× growth" }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "okonkwo-insurance",
+    "client": "Okonkwo Insurance Group",
+    "industry": "Insurance Brokers",
+    "headline": "25 hours saved monthly with lead automation",
+    "metric": "25 hrs saved/month",
+    "challenge": "James was spending hours every week manually following up with leads, sending policy reminders, and tracking conversations in spreadsheets.",
+    "solution": "We built a professional website with lead capture forms, automated email sequences for new inquiries, and a simple CRM to track every client interaction.",
+    "results": [
+      { "label": "Time saved", "value": "25 hrs/month" },
+      { "label": "Lead conversion", "value": "30% improvement" },
+      { "label": "Client retention", "value": "15% increase" }
+    ],
+    "featured": false
+  }
+]
